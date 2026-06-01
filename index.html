@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern, production-ready To-Do List application">
+    <title>To-Do List Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1>My Tasks</h1>
+        <p class="subtitle">Stay organized and productive</p>
+    </header>
+
+    <main class="app-container">
+        <section class="todo-card">
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="task-input" 
+                    class="task-input" 
+                    placeholder="Add a new task..."
+                    aria-label="Enter new task"
+                >
+                <button 
+                    id="add-btn" 
+                    class="add-btn" 
+                    aria-label="Add task button"
+                >
+                    Add Task
+                </button>
+            </div>
+
+            <div class="list-container">
+                <ul id="todo-list" class="todo-list" aria-label="Task list">
+                </ul>
+                <div id="empty-state" class="empty-state">
+                    <p>No tasks yet. Add one to get started! 🚀</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; 2026 To-Do List. Build with vanilla JavaScript.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
